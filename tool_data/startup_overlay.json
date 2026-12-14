@@ -1,0 +1,98 @@
+{
+ "Q0021": {
+  "PromptTask": "track competitor pricing every week without a research hire",
+  "ToolPrompt": "Extract from [COMPETITOR PRICING PAGE URL] for every plan: plan name, monthly price, annual price, seat limit and the top 5 features listed. One row per plan. Skip ads and cookie banners. Export to a sheet I can re-run every Monday."
+ },
+ "Q0022": {
+  "PromptTask": "background music for a product demo so the voiceover stays clear",
+  "ToolPrompt": "Calm, modern background track for a 45-second [PRODUCT TYPE] demo video. About 90 BPM, soft piano and warm pad, light percussion, a gentle lift at 0:30, clean ending. No vocals and no sudden drops, so a voiceover stays easy to hear."
+ },
+ "Q0023": {
+  "PromptTask": "pick the right model for a real task before you pay for any of them",
+  "ToolPrompt": "A customer wrote: [PASTE EMAIL]. Reply in under 120 words: apologise once, explain what happened in two sentences, state the fix and the date, and offer [REMEDY]. Plain language, no corporate filler. Send the same prompt to three models in one chat and keep the best reply."
+ },
+ "Q0024": {
+  "PromptTask": "placeholder 3D assets for a game or app prototype",
+  "ToolPrompt": "Low-poly [OBJECT, e.g. wooden treasure chest] in a simple stylised look. Rounded, chunky shape that stays readable at small size on a phone screen. One material, no interior detail, game-ready for a prototype."
+ },
+ "Q0025": {
+  "PromptTask": "get a first landing page live this week",
+  "ToolPrompt": "Build a one-page site for [BUSINESS NAME], a [WHAT YOU DO] for [WHO]. Sections: one-line promise, the problem in 3 bullets, how it works in 3 steps, pricing starting at [PRICE], an FAQ answering the 4 objections buyers raise, and a form to book a call. Tone: plain and confident, no buzzwords."
+ },
+ "Q0026": {
+  "PromptTask": "get your first 50 outbound conversations going",
+  "ToolPrompt": "Find 50 [ROLE] at [TYPE] companies with [SIZE] employees in [REGION]. For each, write a 3-line first email that mentions one specific thing about their company, states the problem we solve ([PROBLEM]) and asks one question. Add a follow-up for day 3 and day 7. No attachments."
+ },
+ "Q0027": {
+  "PromptTask": "get the signal from a 60-page market report in five minutes",
+  "ToolPrompt": "Summarise this document for a founder with 5 minutes: the 5 findings that matter for a [YOUR MARKET] startup, the one number to remember from each, what each means for our roadmap, and anything that contradicts these assumptions: [YOUR ASSUMPTIONS]."
+ },
+ "Q0028": {
+  "PromptTask": "build a target list before your first outbound campaign",
+  "ToolPrompt": "Search brief: Job title is Head of [FUNCTION] or VP [FUNCTION]. Company size [RANGE] employees. Industry [INDUSTRY]. Location [REGION]. Exclude companies already in my CRM. Return name, role, company and verified work email."
+ },
+ "Q0071": {
+  "RunIn": "ChatGPT or Claude",
+  "RunInNote": "Upload your card or bank export (CSV) and paste the prompt under it."
+ },
+ "Q0072": {
+  "RunIn": "Claude",
+  "RunInNote": "It handles a long paste, so drop in the full year of numbers."
+ },
+ "Q0073": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste the contract and the email thread so the wording fits the facts."
+ },
+ "Q0075": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste the brief, your rates and your past quotes, then run it."
+ },
+ "Q0076": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste the whole contract, not extracts, so nothing is missed. This is not legal advice."
+ },
+ "Q0077": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste your task list and it sorts what to hand off first."
+ },
+ "Q0078": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste the project summary and the client's last message."
+ },
+ "Q0079": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste the email body and ask for ten options at once."
+ },
+ "Q0080": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste your product page and the people you want to ask."
+ },
+ "Q0081": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste your current About page and three customer quotes."
+ },
+ "Q0082": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste the review and what actually happened."
+ },
+ "Q0083": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste the request and your reasons, then check the tone before sending."
+ },
+ "Q0084": {
+  "RunIn": "Notion AI",
+  "RunInNote": "It reads the goals and notes already in your workspace, so there is nothing to paste."
+ },
+ "Q0085": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste the client win and your usual post style."
+ },
+ "Q0086": {
+  "RunIn": "ChatGPT",
+  "RunInNote": "Paste your video outline and ask for ten title options."
+ },
+ "Q0087": {
+  "RunIn": "Claude",
+  "RunInNote": "Paste your offer, price and deadline, then run it for all three emails."
+ }
+}
